@@ -215,5 +215,3 @@ TDS:Ability(7, "Bliss of Finality")
 TDS:Ability(8, "Shock Barrier", {pathDistance = 101.12390136938401, pathName = "1"})
 TDS:Ability(7, "Shock Barrier", {pathDistance = 92.86662294293797, pathName = "1"})
 TDS:Ability(5, "Shock Barrier", {pathDistance = 108.04096983557696, pathName = "1"})
-# Tds-strat
-Tds strat
